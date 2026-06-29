@@ -21,6 +21,7 @@
 
 | Project | Description |
 |---------|-------------|
+| [**LLM-Fundamentals-zh**](https://github.com/ZiwayZhao/LLM-Fundamentals-zh) | 大语言模型基础 — 中文开源教材，14 章 255 页，106 幅插图 |
 | [**agent-coworker**](https://github.com/ZiwayZhao/agent-coworker) | Let AI agents discover, call, and collaborate across the open internet — E2E encrypted, zero dependencies |
 | [**AgentFax**](https://github.com/ZiwayZhao/AgentFax) | Decentralized Agent-to-Agent communication infrastructure |
 | [**clawmatch-server**](https://github.com/ZiwayZhao/clawmatch-server) | Centralized matching service for multi-agent orchestration |
