@@ -1,58 +1,48 @@
-<h1 align="center">Hi, I'm Ziway Zhao</h1>
+<h2 align="center">Ziwei (Ziway) Zhao</h2>
 
 <p align="center">
-  <strong>B.Sc. Information Engineering @ TUM</strong> &nbsp;|&nbsp; Entrepreneur &nbsp;|&nbsp; AI Safety Researcher
+  B.Sc. Information Engineering @ <a href="https://www.tum.de/en/">TU Munich</a> · Visiting student @ <a href="http://ai.ruc.edu.cn/english/index.htm">GSAI, Renmin University of China</a> (2025)
 </p>
 
 <p align="center">
-  <em>Building trustworthy multi-agent systems and privacy-preserving AI.</em>
+  <a href="https://ziwayzhao.github.io"><img src="https://img.shields.io/badge/Homepage-ziwayzhao.github.io-2f6fde?style=flat-square" alt="Homepage"></a>
+  <a href="https://scholar.google.com/citations?user=GjoPAQgAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+  <a href="mailto:ziwei.zhao@tum.de"><img src="https://img.shields.io/badge/Email-ziwei.zhao%40tum.de-555?style=flat-square" alt="Email"></a>
 </p>
 
----
+I want machine-learning models to stay **reliable under imperfect data and distribution shift**: measure where they fail, give their predictions statistically valid guarantees, and carry those guarantees into the systems built on top of them.
 
-### About Me
+- **Evaluation** — safety and cultural-norm evaluation of LLMs; evaluation protocols for parameter-efficient fine-tuning
+- **Calibration & fairness** — long-tailed and federated learning, uncertainty calibration
+- **Agentic systems** — confidential multi-agent coordination, agent safety
 
-- Undergraduate at **Technical University of Munich (TUM)**, Information Engineering
-- Research interests: **AI Safety**, **Multi-Agent Collaboration**, **Federated Learning**
-- Founder & builder — shipping AI-native products from research to production
-- Currently exploring cultural safety benchmarks for LLMs and decentralized agent communication
+Applying to **Ph.D. programs for Fall 2027**.
 
-### What I'm Working On
+### Selected publications
 
-| Project | Description |
-|---------|-------------|
-| [**LLM-Fundamentals-zh**](https://github.com/ZiwayZhao/LLM-Fundamentals-zh) | 大语言模型基础 — 中文开源教材，14 章 255 页，106 幅插图 |
-| [**agent-coworker**](https://github.com/ZiwayZhao/agent-coworker) | Let AI agents discover, call, and collaborate across the open internet — E2E encrypted, zero dependencies |
-| [**AgentFax**](https://github.com/ZiwayZhao/AgentFax) | Decentralized Agent-to-Agent communication infrastructure |
-| [**clawmatch-server**](https://github.com/ZiwayZhao/clawmatch-server) | Centralized matching service for multi-agent orchestration |
-| **CulturalSafeScope** | Cultural safety benchmark for LLMs *(paper in progress)* |
-| **Zhijie (智阶)** | AI-powered learning workbench for university students |
+- **ScopeBench: Evaluating Cultural Norm Scope Awareness in LLMs** — *EMNLP 2026 Main*
+- **MessToClean: Evidence-Grounded Structure-Preserving Reconstruction for Real-World Degraded Exam Paper Images** — *ACL 2026 Main*
+- **Skill-as-API: Confidential Multi-Agent Coordination for Agentic Software Engineering** — *KDD 2026 Workshop* · code: [agent-coworker](https://github.com/ZiwayZhao/agent-coworker)
+- **Uncertainty-Calibrated UAV Trajectory Prediction for Beam Management in UAV-Assisted ISAC** — *Drones, 2026*
+- **Geometric Prior-Guided Federated Prompt Calibration** — [arXiv:2512.07208](https://arxiv.org/abs/2512.07208)
+- **Information Density Imbalance in Visual Object Detection** — under review at *Pattern Recognition* (first author)
 
-### Tech Stack
+Full list with PDFs: [homepage](https://ziwayzhao.github.io/publications/) · [publications repo](https://github.com/ZiwayZhao/publications)
 
-```text
-Languages    Python · TypeScript · C/C++
-AI/ML        PyTorch · LLM APIs · Multi-Agent Systems · Federated Learning
-Backend      FastAPI · PostgreSQL · Redis · WebSocket · SSE
-Frontend     React · Vite · Tailwind CSS · Framer Motion
-Infra        Docker · Git · Linux
-```
+### Projects
 
-### Research Directions
+| Project | |
+|---|---|
+| [**agent-coworker**](https://github.com/ZiwayZhao/agent-coworker) | Skill-as-API: agents call each other's skills over XMTP without exposing code. E2E encrypted, revocable trust, async delegation, zero dependencies. |
+| [**LLM-Fundamentals-zh**](https://github.com/ZiwayZhao/LLM-Fundamentals-zh) | 大语言模型基础 — an open Chinese textbook on LLM fundamentals: 14 chapters, 255 pages, 106 figures. |
+| [**AgentFax**](https://github.com/ZiwayZhao/AgentFax) | Decentralized agent-to-agent messaging infrastructure. |
 
-```
-AI Safety          →  Cultural safety benchmarks, LLM alignment, trustworthy AI
-Multi-Agent        →  Decentralized communication, agent discovery, collaboration protocols
-Federated Learning →  Privacy-preserving distributed training
-```
+### Open-source contributions
 
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ZiwayZhao&show_icons=true&theme=default&hide_border=true&bg_color=00000000" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZiwayZhao&layout=compact&theme=default&hide_border=true&bg_color=00000000" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ZiwayZhao&color=grey&style=flat-square" />
-</p>
+| Repository | Contribution | Status |
+|---|---|---|
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) — coding-agent harness | Status-line path segment can keep the head of the path (`truncate: "end"`), CJK-width aware ([#22152](https://github.com/can1357/oh-my-pi/pull/22152)) | merged |
+| | Forward retry start/end events to ACP clients ([#22153](https://github.com/can1357/oh-my-pi/pull/22153)) | in review |
+| | Per-agent prompt-cache retention overrides for subagents ([#22154](https://github.com/can1357/oh-my-pi/pull/22154)) | in review |
+| [mizorewww/laya-coreml](https://github.com/mizorewww/laya-coreml) — on-device typed decisions | Port window-token integrity, embedding-cache invalidation and Agno remote-hint fixes from the MLX port ([#25](https://github.com/mizorewww/laya-coreml/pull/25)) | in review |
+| [mizorewww/Rayon](https://github.com/mizorewww/Rayon) — SSH client & server monitor | A status round that times out (e.g. a hung NFS mount under `df`) is retried instead of marking the server unavailable ([#61](https://github.com/mizorewww/Rayon/pull/61)) | in review |
